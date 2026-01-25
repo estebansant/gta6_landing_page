@@ -39,7 +39,7 @@ const ViceCityIntroduction = () => {
     });
 
   return (
-    <section className="entrance-vice-city flex flex-col items-start justify-end pb-[18vh] h-dvh gap-[2rem] max-w-[70vw] md:max-w-[75vw] mx-auto">
+    <section className="entrance-vice-city flex flex-col items-start justify-end lg:pb-[5%] h-dvh gap-[2rem] max-w-[70vw] md:max-w-[75vw] mx-auto">
         <h2 className='gradient-title'>Vice City, USA.</h2>
 
         <p className="gradient-text text-left">

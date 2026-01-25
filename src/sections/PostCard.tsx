@@ -10,11 +10,11 @@ const PostCard = () => {
         if (!video) return;
         const tl = gsap.timeline({
             scrollTrigger: {
-                trigger: "post-card",
-                start: "top center",
-                end: "bottom center",
+                trigger: '.post-card',
+                start: 'top center',
+                end: 'bottom center',
                 scrub: true,
-            }
+              }
         })
 
         video.onloadedmetadata = () => {
@@ -24,27 +24,27 @@ const PostCard = () => {
                 ease: "power1.inOut"
             }, "<")
         }
-    }, [])
+    })
   return (
     <section className="post-card">
-        <div className="animated-gradient-bg"/>
+      <div className="animated-gradient-bg" />
 
-        <div className="post-card-wrapper group hover:rotate-1 hover:scale-[1.02] transition duration-700 hover:cursor-pointer">
-            <img src="/images/overlay.webp" />
+      <div className="post-card-wrapper group hover:rotate-1 hover:-[1.02] transition duration-700">
+        <img src="/images/overlay.webp" />
 
-            <video 
-                ref={videoRef}
-                muted
-                playsInline
-                autoPlay
-                preload="auto"
-                src="/videos/postcard-vd.mp4"
-            />
+        <video 
+          ref={videoRef}
+          muted
+          playsInline
+          autoPlay
+          preload="auto"
+          src="/videos/postcard-vd.mp4"
+        />
 
-            <button className="group-hover:bg-yellow transition duration-700">
-                Explore Leonida Keys
-            </button>
-        </div>
+        <button className="group-hover:bg-yellow transation duration-700">
+          Explore Leonida Keys
+        </button>
+      </div>
     </section>
   )
 }

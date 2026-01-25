@@ -4,6 +4,7 @@ import Hero from "./sections/Hero";
 import Navbar from "./sections/Navbar";
 import FirstVideo from "./sections/FirstVideo";
 import ViceCityIntroduction from "./sections/ViceCityIntroduction";
+import Jason from "./sections/Jason";
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -14,6 +15,7 @@ const App = () => {
         <Hero />
         <ViceCityIntroduction />
         <FirstVideo />
+        <Jason />
     </main>
   )
 }

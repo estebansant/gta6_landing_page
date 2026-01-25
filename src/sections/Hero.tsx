@@ -41,6 +41,11 @@ const Hero = () => {
         gsap.to(".overlay-logo", {opacity:0})
     }}, "<")
     .to(".entrance-message", {duration:1, ease: "power1.inOut", maskImage: "radial-gradient(circle at 50% 0vh, black 50%, transparent 100%)"}, "<")
+    .to(".entrance-message", {
+        duration: 1,
+        ease: "power1.inOut",
+        maskImage: "radial-gradient(circle at 50% 0vh, black 10%, transparent 0%)"
+    }, "+=1");
   })
 
   return (

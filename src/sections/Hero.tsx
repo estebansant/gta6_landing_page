@@ -40,10 +40,11 @@ const Hero = () => {
     .to(".overlay-logo", {opacity:1, onComplete: () => {
         gsap.to(".overlay-logo", {opacity:0})
     }}, "<")
-    .to(".entrance-message", {duration:1, ease: "power1.inOut", maskImage: "radial-gradient(circle at 50% 0vh, black 50%, transparent 100%)"}, "<")
+    .to(".entrance-message", {duration:1, ease: "power1.inOut", scale: 1.25, maskImage: "radial-gradient(circle at 50% 0vh, black 50%, transparent 100%)"}, "<")
     .to(".entrance-message", {
         duration: 1,
         ease: "power1.inOut",
+        scale: 1,
         maskImage: "radial-gradient(circle at 50% 0vh, black 10%, transparent 0%)"
     }, "+=1");
   })

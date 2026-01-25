@@ -69,6 +69,9 @@ main {
   .gradient-title {
     @apply text-[3.4rem] leading-[3rem] md:text-[5rem] font-round-bold !font-extrabold uppercase md:leading-[4.5rem] text-center bg-gradient-to-r from-pink-400 via-red-400 to-orange-400 bg-clip-text text-transparent;
   }
+  .gradient-text {
+    @apply text-[1.6rem] leading-[1.4rem] md:text-[2.6rem] font-round-bold !font-medium md:leading-[2.8rem] text-center bg-gradient-to-r from-pink-400 via-red-400 to-orange-400 bg-clip-text text-transparent;
+  }
   .hero-section {
     @apply w-dvw h-dvh relative overflow-hidden;
 
@@ -106,6 +109,9 @@ main {
     .text-wrapper {
       @apply mt-40 md:mt-60 2xl:mt-44 3xl:top-48;
     }
+  }
+  entrance-vice-city {
+    @apply absolute inset-0 w-full h-dvh overflow-hidden z-20;
   }
   .jason {
     @apply relative z-10 lg:ps-40 2xl:ps-80 ps-10 py-40 mt-60 flex lg:flex-row flex-col justify-between gap-5 w-dvw overflow-x-hidden;

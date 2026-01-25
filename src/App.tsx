@@ -7,6 +7,7 @@ import ViceCityIntroduction from "./sections/ViceCityIntroduction";
 import Jason from "./sections/Jason";
 import SecondVideo from "./sections/SecondVideo";
 import Lucia from "./sections/Lucia";
+import PostCard from "./sections/PostCard";
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -22,6 +23,8 @@ const App = () => {
 
         <SecondVideo />
         <Lucia />
+
+        <PostCard />
     </main>
   )
 }

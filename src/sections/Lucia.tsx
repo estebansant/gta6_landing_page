@@ -31,7 +31,7 @@ const Lucia = () => {
 
   return (
     <section className="lucia-life">
-        <div className="flex flex-col gap-5 items-end img-box lg:1/2 ps-10 mt-96">
+        <div className="flex flex-col gap-5 items-end img-box lg:w-1/2 ps-10 mt-96">
             <div className="lucia-1">
                 <img src="/images/lucia-1.webp"/>
             </div>
